@@ -1,0 +1,8 @@
+Una aplicación comunitaria se puede usar para distintos objetivos, la comunidad puede
+adaptarlas a sus propias necesidades, como organizar reportes, enviar alertas o monitorear
+el desarollo del trabajo comunitario. un ejemplo claro de su importacia son las alertas
+tempranas de seguridad y emergencias, en situaciones de riesgo el sistema lanza
+notificaciones automaticas a los telefonos de los habitantes en tiempo real, nos permite
+las actividades comunitarias realizadas actualmente, las actividades pendientes, quienes
+las hicieron y cuando, de esta manera las comunidades son tranparentes y consolidan un 
+sistema de democracia interna.

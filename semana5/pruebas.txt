@@ -1,0 +1,3 @@
+En la ruta / se puede obsevar que el servidor esta activo
+En la ruta /saludo se puede observar el saludo
+En la ruta /mensaje/juan se peude observar el saludo Hola juan
